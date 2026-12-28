@@ -55,6 +55,7 @@ I am looking for **internships and junior roles in machine learning, computer vi
 
 ## Experience and leadership
 
+- **Vice Chairman, IEEE Computer Society Student Branch Chapter, E-JUST.** Support the chapter's leadership in planning and running technical events and activities for computer science students.
 - **Vice Chairman, Energy Squad, E-JUST.** Led club operations and managed cross-functional teams on energy-focused technical projects.
 - **Vice Head of Organizing Committee, SWUG Club, E-JUST** *(Feb 2025 – Jun 2025)*. Coordinated technical workshops and campus events: logistics, marketing and budget planning; grew the club's community presence.
 - **Retention Specialist, Optimum** *(Aug 2024 – Jun 2025)*. Managed customer accounts to improve retention, negotiated service terms and analyzed feedback to improve service delivery.
